@@ -1,7 +1,5 @@
 # QR code generator
 
-Generate your own QR-code with this lightweight generator.
-
 ---
 <div align="center">
 
@@ -14,6 +12,8 @@ Run this service in the cloud with a single click.
 </div>
 
 ---
+
+Generate your own QR-code with this lightweight generator.
 
 ## How to
 Copy the sample env to your own .env file. You can set the data for the QR-code with the `TEXT` varaiable (i.e a webpage URL). If you want a logo in your
